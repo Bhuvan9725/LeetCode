@@ -1,5 +1,5 @@
 class Solution {
-    public double calc(double x,long n){
+    public double calc(double x,int n){
         if(n==0){
             return 1.0;
         }
