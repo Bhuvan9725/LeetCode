@@ -1,7 +1,7 @@
 class Solution {
     public double calc(double x,int n){
         if(n==0){
-            return 1.0;
+            return 1;
         }
         double half=calc(x,n/2);
         if(n%2==0){
